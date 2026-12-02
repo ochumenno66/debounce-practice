@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="./script.js" defer></script>
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f3f0eb;
+        font-family: Arial, sans-serif;
+        color: #30302e;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 500px;
+        padding: 20px;
+      }
+
+      .card {
+        padding: 40px;
+        background: #fff;
+        border-radius: 20px;
+        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.06);
+      }
+
+      input {
+        width: 100%;
+        padding: 14px;
+        border: 1px solid #dedbd6;
+        border-radius: 10px;
+        outline: none;
+        font-size: 15px;
+      }
+
+      input:focus {
+        border-color: #a17b58;
+      }
+
+      .result {
+        min-height: 100px;
+        margin-top: 25px;
+        padding: 18px;
+        background: #f8f6f3;
+        border-radius: 10px;
+      }
+
+      .result-label {
+        display: block;
+        margin-bottom: 10px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #a17b58;
+      }
+
+      #output {
+        overflow-wrap: anywhere;
+        font-size: 15px;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <div class="card">
+        <input type="text" id="text-input" placeholder="Напиши что-нибудь..." />
+        <div class="result">
+          <span class="result-label">Результат</span>
+          <p id="output"></p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
